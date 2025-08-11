@@ -1,0 +1,37 @@
+class Jornal:
+    def _init_ (self, autor,titulo,editora):
+        self.autor=autor 
+        self.titulo= titulo 
+        self.editora=editora
+
+        def dispaly_details(self):
+           
+            print(f"o jornal: {self.titulo},do autor(a):{self.autor}, da editora:{selfeditora}." )
+
+class Revista:
+    def _init_(self, autor, titulo, editora):
+        self,autor=autor 
+        self,titulo=titulo
+        self,editora=editora
+        
+        def display_details(self):
+             print(f"a revista: {self.titulo},do autor(a):{self.autor}, da editora:{selfeditora}." )
+
+class Livro:
+    def __init__ (self, autor, editora,titulo):
+        self.autor=autor
+        self.editora=editora
+        self.titulo=titulo
+
+    def display_details(self):
+             print(f"o livro: {self.titulo},do autor(a):{self.autor}, da editora:{selfeditora}." )
+             
+
+jornal= Jornal ("g1", "globo", "kaio")
+ jornal.display_details()
+
+ revista= Revista: ("dazed", "sbt", "oruam")
+ revista.display_details()
+
+livro= Livro:("biblia", "Deus" "Jesus")  
+livro=livro.dispaly_details()
